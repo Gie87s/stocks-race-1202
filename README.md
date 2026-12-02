@@ -10,3 +10,7 @@ This bot implements a two-sleeve strategy for the make.fun stocks-race competiti
     - This allows the bot to maintain trading activity at a negligible cost, as these micro trades are tiny compared to the core portfolio.
 
 This strategy minimizes trading fees and slippage by focusing on holding core assets while fulfilling the trading volume guardrail with inexpensive micro-positions.
+
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Gie87s/stocks-race-1202/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Gie87s/stocks-race-1202/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
